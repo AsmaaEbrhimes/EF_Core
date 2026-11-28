@@ -8,3 +8,11 @@ npm install primeng @primeuix/themes
 ```csharp
 npm install jwt-decode
 ```
+
+
+
+
+# Install angular-svg
+```csharp
+npm install angular-svg-icon
+```
